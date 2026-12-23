@@ -469,9 +469,9 @@ let sigCanvas=null;
 const DOCT=(P.get('doc')||'poa');
 const FEM=P.get('g')==='f'; const g=(m,f)=>FEM?f:m;
 const pad2=x=>String(x).padStart(2,'0');
-// התאריך נשאר ריק עד לשליחה, ואז מתמלא בתאריך השליחה
+// התאריך מוצג מרגע פתיחת הדף (תאריך היום), ומתעדכן שוב ברגע השליחה
 let SENT=null;
-const dstr=()=>SENT?pad2(SENT.getDate())+'.'+pad2(SENT.getMonth()+1)+'.'+SENT.getFullYear():'';
+const dstr=()=>{const D=SENT||new Date();return pad2(D.getDate())+'.'+pad2(D.getMonth()+1)+'.'+D.getFullYear()};
 const dbl=()=>dstr()||'______________';
 const nm=()=>NAME||'____________________';
 // מספר שאינו ספרות בלבד מוצג כדרכון; בלי מספר השורה נשארת ריקה
