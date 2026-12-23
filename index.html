@@ -516,7 +516,7 @@ function spec(){
   A.push({t:'p',b:true,s:`ולראיה באתי על החתום, היום ${dbl()}.`});
   A.push({t:'p',s:'מספר טלפון: '+(ph?'\u200E'+ph+'\u200F':'________________')});
   A.push({t:'sig',label:g('חתימת הלקוח','חתימת הלקוחה')});
-  A.push({t:'att',title:false,s:'הנני מאשר את חתימת מרשי הנ"ל.'});
+  A.push({t:'att',title:false,s:`הנני מאשר את חתימת ${g('מרשי','מרשתי')} הנ"ל.`});
   A.push({t:'lsig',label:LAWYER.sign});
  } else if(DOCT==='trib'){
   const auth=P.get('a')||'יחידת הטיפול במבקשי מקלט', dd=P.get('dd'), f=P.get('f'), x=P.get('enf')==='1';
